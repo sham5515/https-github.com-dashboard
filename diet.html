@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet | NANA'S Luxury Pink Media</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .category-hero {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #000;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .category-hero-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.5;
+            transition: transform 10s linear;
+        }
+
+        .category-hero:hover .category-hero-img {
+            transform: scale(1.1);
+        }
+
+        .category-hero h1 {
+            position: relative;
+            z-index: 1;
+            font-size: 4.5rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .editorial-intro {
+            max-width: 700px;
+            margin: 100px auto;
+            text-align: center;
+        }
+
+        .editorial-intro p {
+            font-size: 1.1rem;
+            line-height: 2.4;
+            color: var(--text-dark);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 50px;
+            margin-bottom: 120px;
+        }
+
+        .product-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(192, 108, 132, 0.08);
+            border-radius: 20px;
+            padding: 30px;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .product-card.reveal {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(192, 108, 132, 0.12);
+            border-color: rgba(192, 108, 132, 0.2);
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .product-img-wrapper {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            aspect-ratio: 4/3;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(192, 108, 132, 0.03);
+        }
+
+        .product-card img {
+            max-width: 90%;
+            max-height: 90%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .product-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .product-card h3 {
+            font-size: 1.4rem;
+            color: var(--luxury-pink-deep);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .product-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            min-height: 3.8em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">NANA'S EDITORIAL</a>
+                <div class="nav-links">
+                    <a href="about.html">About</a>
+                    <a href="beauty.html">Beauty</a>
+                    <a href="diet.html">Diet</a>
+                    <a href="health.html">Health</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="category-hero">
+            <img src="diet-category-hero.png" alt="Diet Editorial" class="category-hero-img">
+            <h1>Diet</h1>
+        </section>
+
+        <section class="container">
+            <div class="editorial-intro">
+                <p>
+                    「痩せる」という言葉に、私たちはどれほどのプレッシャーを抱えてきたでしょうか。本来、ダイエットとは自分自身の体を慈しみ、理想のフォルムへと導くためのクリエイティブな過程であるべきです。
+                </p>
+                <p style="margin-top: 20px;">
+                    単なる食事制限や激しい運動を推奨するのではなく、あなたのライフスタイルに寄り添い、長く続けられる「整え方」を提案します。内側からの美しさを引き出し、鏡を見るのが待ち遠しくなるような毎日へ。私が選び抜いた、確かなサポートアイテムをご紹介します。
+                </p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4AX7WB+92UZW2+4EPM+63OY9" rel="nofollow">
+                            <img border="0" alt="SOELU"
+                                src="https://www22.a8.net/svt/bgt?aid=260210747549&wid=001&eno=01&mid=s00000020569001025000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www16.a8.net/0.gif?a8mat=4AX7WB+92UZW2+4EPM+63OY9" alt="">
+                    </div>
+                    <h3>SOELU（ソエル）</h3>
+                    <p>自宅が本格ヨガスタジオに。ライブレッスンでプロから直接指導を受けられる、国内最大級のオンラインフィットネス。無理なく、美しく、自分のペースで体を整えます。</p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4AX7WB+92UZW2+4EPM+63OY9" class="btn-outline"
+                        rel="nofollow">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="diet-the-clinic.html">
+                            <img border="0" alt="THE CLINIC"
+                                src="https://www27.a8.net/svt/bgt?aid=260209742668&wid=001&eno=01&mid=s00000027247002003000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www16.a8.net/0.gif?a8mat=4AX74E+B1PKVM+5U8M+BXB8X" alt="">
+                    </div>
+                    <h3>THE CLINIC</h3>
+                    <p>「痩せる」から「デザインする」へ。脂肪吸引専門クリニックが提案する、医学的ボディコントゥアリング。</p>
+                    <a href="diet-the-clinic.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="https://via.placeholder.com/400x500?text=Beauty+Support+A" alt="バランスシェイク">
+                    </div>
+                    <h3>プレミアム・バランスシェイク</h3>
+                    <p>朝の一杯を、究極の美習慣に。厳選された美容成分と栄養素が、しなやかな体作りを支えます。</p>
+                    <a href="#" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="https://via.placeholder.com/400x500?text=Beauty+Support+B" alt="燃焼習慣サプリ">
+                    </div>
+                    <h3>アクティブバーン・リチュアル</h3>
+                    <p>日常の動きを効率的に。自然由来の成分が,内側からのリズムを静かに高めます。</p>
+                    <a href="#" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="https://via.placeholder.com/400x500?text=Beauty+Support+C" alt="置き換え酵素">
+                    </div>
+                    <h3>オーガニック・エンザイム・ドロップ</h3>
+                    <p>熟成された自然の恵み。優しくカラダをリセットし、澄んだコンディションへと導きます。</p>
+                    <a href="#" class="btn-outline">詳細を見る</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 NANA'S LUXURY PINK MEDIA. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal cards sequentially on load
+        window.addEventListener('load', () => {
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.classList.add('reveal');
+                }, index * 150);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

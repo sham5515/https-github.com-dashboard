@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty | NANA'S Luxury Pink Media</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .category-hero {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #000;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .category-hero-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.5;
+            transition: transform 10s linear;
+        }
+
+        .category-hero:hover .category-hero-img {
+            transform: scale(1.1);
+        }
+
+        .category-hero h1 {
+            position: relative;
+            z-index: 1;
+            font-size: 4.5rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .editorial-intro {
+            max-width: 700px;
+            margin: 100px auto;
+            text-align: center;
+        }
+
+        .editorial-intro p {
+            font-size: 1.1rem;
+            line-height: 2.4;
+            color: var(--text-dark);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 50px;
+            margin-bottom: 120px;
+        }
+
+        .product-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(192, 108, 132, 0.08);
+            border-radius: 20px;
+            padding: 30px;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .product-card.reveal {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(192, 108, 132, 0.12);
+            border-color: rgba(192, 108, 132, 0.2);
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .product-img-wrapper {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            aspect-ratio: 4/3;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(192, 108, 132, 0.03);
+        }
+
+        .product-card img {
+            max-width: 90%;
+            max-height: 90%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .product-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .product-card h3 {
+            font-size: 1.4rem;
+            color: var(--luxury-pink-deep);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .product-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            min-height: 3.8em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">NANA'S EDITORIAL</a>
+                <div class="nav-links">
+                    <a href="about.html">About</a>
+                    <a href="beauty.html">Beauty</a>
+                    <a href="diet.html">Diet</a>
+                    <a href="health.html">Health</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="category-hero">
+            <img src="beauty-category-hero.png" alt="Beauty Editorial" class="category-hero-img">
+            <h1>Beauty</h1>
+        </section>
+
+        <section class="container">
+            <div class="editorial-intro">
+                <p>
+                    外面を磨くことは、内面への敬意を払うことだと私は信じています。流行の成分や煌びやかなパッケージに惑わされるのではなく、自分の肌が、そして心が本当に欲しているものを見極める。その審美眼を養うことが、真の美容への第一歩です。
+                </p>
+                <p style="margin-top: 20px;">
+                    ここでは、私が実際に数ヶ月使い続け、明らかな変化を感じたアイテムだけをセレクトしました。スキンケアからボディケアまで、ラグジュアリーでありながら本質的な価値を持つ製品たち。あなたの美しさを「整える」ための、静かな提案です。
+                </p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="beauty-haricchi.html">
+                            <img border="0" alt="ハリッチ プレミアム ＋"
+                                src="https://www27.a8.net/svt/bgt?aid=260209742781&wid=001&eno=01&mid=s00000020822005003000&mc=1">
+                        </a>
+                    </div>
+                    <h3>ハリッチ プレミアム ＋</h3>
+                    <p>銀座の名門「ハリッチ」のエイジングケア美容液。ヒト幹細胞培養液が、肌本来の輝きを引き出します。</p>
+                    <a href="beauty-haricchi.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="beauty-prod-01.png" alt="プレミアムナイトセラム">
+                    </div>
+                    <h3>プレミアムナイトセラム</h3>
+                    <p>睡眠中の肌修復機能に着目した、贅沢な夜用美容液。翌朝の肌の「密度」が変わる体験を。</p>
+                    <a href="beauty-prod-01.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4AX74E+C210S2+53L6+NTZCH" rel="nofollow">
+                            <img border="0" alt="STELLA BEAUTE LUNA"
+                                src="https://www29.a8.net/svt/bgt?aid=260209742729&wid=001&eno=01&mid=s00000023793004003000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www13.a8.net/0.gif?a8mat=4AX74E+C210S2+53L6+NTZCH" alt="">
+                    </div>
+                    <h3>STELLA BEAUTE LUNA</h3>
+                    <p>業界最高峰の照射パワーと快適な冷却機能を。家庭用IPL光美容器の決定版が、あなたの素肌をラグジュアリーに整えます。</p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4AX74E+C210S2+53L6+NTZCH" class="btn-outline"
+                        rel="nofollow">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4AX74E+C3TBLE+53L6+TSBE9" rel="nofollow">
+                            <img border="0" alt="STELLA BEAUTE"
+                                src="https://www23.a8.net/svt/bgt?aid=260209742732&wid=001&eno=01&mid=s00000023793005003000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www10.a8.net/0.gif?a8mat=4AX74E+C3TBLE+53L6+TSBE9" alt="">
+                    </div>
+                    <h3>STELLA BEAUTE</h3>
+                    <p>背中まで届く、全身ムダ毛ケアと美肌ケアを一台で。プロ仕様のIPL技術をスタイリッシュなデザインに。</p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4AX74E+C3TBLE+53L6+TSBE9" class="btn-outline"
+                        rel="nofollow">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4AX74E+C37VZM+53L6+C2101" rel="nofollow">
+                            <img border="0" alt="STELLA BEAUTE BFS"
+                                src="https://www28.a8.net/svt/bgt?aid=260209742731&wid=001&eno=01&mid=s00000023793002025000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www19.a8.net/0.gif?a8mat=4AX74E+C37VZM+53L6+C2101" alt="">
+                    </div>
+                    <h3>Beauty Face Stick</h3>
+                    <p>「表情筋を鍛える・ほぐす・温める」の3ステップ。スポットセンシング技術で、あなただけの美容ポイントを的確に捉えます。</p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4AX74E+C37VZM+53L6+C2101" class="btn-outline"
+                        rel="nofollow">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="beauty-orbis-shot-plus.html">
+                            <img border="0" alt="ORBIS Shot Plus"
+                                src="https://www22.a8.net/svt/bgt?aid=260210747422&wid=001&eno=01&mid=s00000008657013016000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www10.a8.net/0.gif?a8mat=4AX7WB+6Z8Y2A+1USQ+25HS3L" alt="">
+                    </div>
+                    <h3>ORBIS Shot Plus</h3>
+                    <p>ポーラ化成工業の知見を結集。ナノカプセル技術が、エイジングサインの根本へ深く、速く、確かな潤いを届けます。</p>
+                    <a href="beauty-orbis-shot-plus.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="beauty-hacktick.html">
+                            <img border="0" alt="HackTick"
+                                src="https://www22.a8.net/svt/bgt?aid=260210747519&wid=001&eno=01&mid=s00000000204052009000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www18.a8.net/0.gif?a8mat=4AX7WB+8KZZQQ+1KO+8LNC0H" alt="">
+                    </div>
+                    <h3>HackTick（ハックティック）</h3>
+                    <p>10秒で、理想の美肌。下地から仕上げまで一本で叶える、多機能スマートスティックファンデーション。</p>
+                    <a href="beauty-hacktick.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="beauty-the-clinic-breast.html">
+                            <img border="0" alt="THE CLINIC Breast"
+                                src="https://www22.a8.net/svt/bgt?aid=260209742666&wid=001&eno=01&mid=s00000027247001003000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www18.a8.net/0.gif?a8mat=4AX74E+B0IPO2+5U8M+5YZ75" alt="">
+                    </div>
+                    <h3>THE CLINIC (Breast)</h3>
+                    <p>自然な美しさは、自身の細胞から。人工物を使わず、脂肪注入のみで叶える「本物」のバストデザイン。</p>
+                    <a href="beauty-the-clinic-breast.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="beauty-holobell.html">
+                            <img border="0" alt="HOLO BELL"
+                                src="https://www25.a8.net/svt/bgt?aid=260209742773&wid=001&eno=01&mid=s00000020317008003000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www17.a8.net/0.gif?a8mat=4AX74E+CS83EA+4CRM+1BNBJL" alt="">
+                    </div>
+                    <h3>HOLO BELL (BB Cream)</h3>
+                    <p>「好印象」を纏う、ジェンダーフリーな美しさ。自然な仕上がりで肌を整える、現代の身だしなみ。</p>
+                    <a href="beauty-holobell.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="beauty-holobell-gel.html">
+                            <img border="0" alt="HOLO BELL Gel"
+                                src="https://www28.a8.net/svt/bgt?aid=260209743044&wid=001&eno=01&mid=s00000020317007005000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www14.a8.net/0.gif?a8mat=4AX74F+Q73EA+4CRM+15PEXD" alt="">
+                    </div>
+                    <h3>HOLO BELL (Gel)</h3>
+                    <p>「潤い」の正解。ミニマリストが選ぶ、一本で完結する高保湿トータルスキンケア。</p>
+                    <a href="beauty-holobell-gel.html" class="btn-outline">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4AX7WB+5XQMYA+4SU8+601S1" rel="nofollow">
+                            <img border="0" alt="EKATO. PRECIOUS GEL PACK"
+                                src="https://www24.a8.net/svt/bgt?aid=260210747359&wid=001&eno=01&mid=s00000022400001008000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www11.a8.net/0.gif?a8mat=4AX7WB+5XQMYA+4SU8+601S1" alt="">
+                    </div>
+                    <h3>EKATO. PRECIOUS GEL PACK</h3>
+                    <p>業界最長、60分間続く炭酸ガス。洗い流し不要の持続型パックが、エステ級のトーンアップと潤いをあなたの肌に記憶させます。</p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4AX7WB+5XQMYA+4SU8+601S1" class="btn-outline"
+                        rel="nofollow">詳細を見る</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-wrapper">
+                        <a href="https://px.a8.net/svt/ejp?a8mat=4AX7WB+5WJRQQ+1USQ+4YMOMP" rel="nofollow">
+                            <img border="0" alt="ORBIS The Cleansing Oil"
+                                src="https://www24.a8.net/svt/bgt?aid=260210747357&wid=001&eno=01&mid=s00000008657030003000&mc=1">
+                        </a>
+                        <img border="0" width="1" height="1"
+                            src="https://www11.a8.net/0.gif?a8mat=4AX7WB+5WJRQQ+1USQ+4YMOMP" alt="">
+                    </div>
+                    <h3>ORBIS The Cleansing Oil</h3>
+                    <p>国内初、ナノサイズの微粒子が毛穴の奥から。メイクも角栓も瞬時に浮かせて落とし、独自の潤いヴェールでしっとりとした素肌へ。</p>
+                    <a href="https://px.a8.net/svt/ejp?a8mat=4AX7WB+5WJRQQ+1USQ+4YMOMP" class="btn-outline"
+                        rel="nofollow">詳細を見る</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 NANA'S LUXURY PINK MEDIA. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal cards sequentially on load
+        window.addEventListener('load', () => {
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.classList.add('reveal');
+                }, index * 150);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>静かに、美しく、整える。 | NANA'S Luxury Pink Media</title>
+    <meta name="description" content="流行に流されない、本質的な美容と健康。NANAによるラグジュアリー・ピンク・アイデンティティ。">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Noto+Sans+JP:wght@100;300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">NANA</a>
+                <div class="nav-links">
+                    <a href="about.html">About</a>
+                    <a href="beauty.html">Beauty</a>
+                    <a href="diet.html">Diet</a>
+                    <a href="health.html">Health</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- Shimmer effect for premium experience while awaiting image generation -->
+            <div class="hero-overlay"></div>
+            <div id="hero-image-container" class="shimmer" style="position: absolute; width: 100%; height: 100%;"></div>
+            <img id="hero-image" src="hero-japanese-woman-pink.png" alt="Natural beauty Japanese woman" class="hero-img"
+                style="opacity: 0; transition: opacity 1.5s ease;">
+
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <h1 class="hero-title">静かに、美しく、整える。</h1>
+                    <p class="hero-subtitle">Essence of Beauty & Health</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="category-grid">
+                    <div class="category-card fade-in">
+                        <h3>Beauty</h3>
+                        <p>外面を磨くことは、内面への敬意。<br>確信を持った逸品だけをここで。</p>
+                        <a href="beauty.html" class="btn-gold">Discover</a>
+                    </div>
+                    <div class="category-card fade-in" style="animation-delay: 0.2s;">
+                        <h3>Diet</h3>
+                        <p>自分を愛せるフォルムを整える。<br>無理のない、けれど確実な歩み。</p>
+                        <a href="diet.html" class="btn-gold">Discover</a>
+                    </div>
+                    <div class="category-card fade-in" style="animation-delay: 0.4s;">
+                        <h3>Health</h3>
+                        <p>すべての美の土台となる健やかさ。<br>科学と感覚の完璧な調和。</p>
+                        <a href="health.html" class="btn-gold">Discover</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: #ffffff;">
+            <div class="container" style="text-align: center; max-width: 800px;">
+                <h2 style="font-size: 2.5rem; color: var(--luxury-pink-deep); margin-bottom: 40px;">NANA'S EDITORIAL
+                </h2>
+                <p style="color: var(--text-muted); line-height: 2.2; font-size: 1.1rem;">
+                    私たちは日々、あまりにも多くの情報に囲まれています。<br>
+                    何を選び、何を使わないか。<br>
+                    その選択の積み重ねが、今のあなたを形作っています。<br><br>
+                    流行を追いかけるのではなく、自分の本質と対話すること。<br>
+                    この場所では、私が一人の女性として体験し、「一生寄り添いたい」と<br>
+                    心から感じたものだけを、綴っています。
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px;">
+                <div style="flex: 2;">
+                    <div class="logo" style="margin-bottom: 20px;">NANA</div>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); max-width: 300px;">
+                        一般人女性NANAによる、<br>美容・ダイエット・健康に特化した<br>編集型ラグジュアリーメディア。
+                    </p>
+                </div>
+                <div style="flex: 1;">
+                    <h4 style="margin-bottom: 20px; font-family: var(--font-heading);">PAGES</h4>
+                    <ul style="list-style: none; font-size: 0.85rem; color: var(--text-muted);">
+                        <li style="margin-bottom: 10px;"><a href="about.html">About</a></li>
+                        <li style="margin-bottom: 10px;"><a href="beauty.html">Beauty</a></li>
+                        <li style="margin-bottom: 10px;"><a href="privacy.html">Privacy</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1;">
+                    <h4 style="margin-bottom: 20px; font-family: var(--font-heading);">HELP</h4>
+                    <ul style="list-style: none; font-size: 0.85rem; color: var(--text-muted);">
+                        <li style="margin-bottom: 10px;"><a href="disclaimer.html">Disclaimer</a></li>
+                        <li style="margin-bottom: 10px;"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NANA'S LUXURY PINK MEDIA. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth image reveal when loaded
+        window.addEventListener('load', () => {
+            const heroImg = document.getElementById('hero-image');
+            const shimmer = document.getElementById('hero-image-container');
+            if (heroImg.complete) {
+                reveal();
+            } else {
+                heroImg.addEventListener('load', reveal);
+            }
+            function reveal() {
+                heroImg.style.opacity = '1';
+                shimmer.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+
+</html>
